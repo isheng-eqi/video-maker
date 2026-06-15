@@ -1,0 +1,12 @@
+{
+  "skill": "video-maker",
+  "entries": [
+    {
+      "version": "1.0.0",
+      "iso": "2026-06-13T10:04:40.910127+00:00",
+      "type": "bootstrap",
+      "description": "免疫系统由 skill-builder-v3 Bootstrap 自动初始化",
+      "source": "bootstrap.py"
+    }
+  ]
+}
